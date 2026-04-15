@@ -12,7 +12,8 @@
     "axios": "^0.21.1",
     "core-js": "^3.3.2",
     "tailwindcss": "^1.1.4",
-    "vue": "^2.6.10"
+    "vue": "^2.6.10",
+    "vue-router": "^3.5.3"
   },
   "devDependencies": {
     "@vue/cli-plugin-babel": "^4.0.0",

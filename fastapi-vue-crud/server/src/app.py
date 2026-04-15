@@ -20,6 +20,7 @@ app = FastAPI()
 
 origins = [
     "http://localhost:8080",
+    "http://localhost:8081",
 ]
 
 app.add_middleware(
